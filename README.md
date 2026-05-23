@@ -1,9 +1,9 @@
 # Production Fraud Detection MLOps Platform
 
-A self-healing, self-updating fraud detection system — from Jupyter notebook to production ML platform with CI/CD, drift detection, shadow deployment, and auto-rollback.
+A self-healing, self-updating fraud detection system, from Jupyter notebook to production ML platform with CI/CD, drift detection, shadow deployment, and auto-rollback.
 
 ## Problem
-A fintech startup has a great fraud model in a notebook — 89% accuracy. But it's stale (8 months old), unmonitored, and deployment takes 2 weeks.
+A fintech startup has a great fraud model in a notebook, 89% accuracy. But it's stale (8 months old), unmonitored, and deployment takes 2 weeks.
 
 ## Quick Start
 
